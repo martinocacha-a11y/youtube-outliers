@@ -1,0 +1,9 @@
+anthropic
+streamlit
+youtube-transcript-api
+yt-dlp
+python-dotenv
+plotly>=5.17.0
+pandas>=2.0.0
+requests>=2.31.0
+Pillow>=10.0.0
